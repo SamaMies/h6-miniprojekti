@@ -9,4 +9,4 @@ Se asentaa UFW-palomuurin, avaa sinne SSH-portin 22 ja laittaa palomuurin pääl
 Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
 - __Tekijät:__ Ahti Aunola ja Miro Hirvikoski
-- __Lisenssi__
+- __Lisenssi:__ GNU General Public License v3.0
