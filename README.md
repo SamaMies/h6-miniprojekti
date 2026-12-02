@@ -16,11 +16,17 @@ Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
 # __Koodi__
 
-```yaml
+hosts.ini
+```
 localhost ansible_connection=local
 
 [all:vars]
 ansible_python_interpreter=/usr/bin/python3
+```
+ansible.cfg
+```
+[defaults]
+inventory = hosts.ini
 ```
 
 # __Projektin rakenne__
