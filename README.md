@@ -14,28 +14,38 @@ Se asentaa UFW-palomuurin, avaa sinne SSH-portin 22 ja laittaa palomuurin pääl
 
 Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
+# __Käyttöönotto__ 
+
+- Lataa ZIP-tiedosto koneellesi
+- Mene terminaliin ja kansioon "ansible" ja aja komento ``ansible-playbook site.yml -K``.
+-  Kirjoita salasanasi kysyttäessä. 
+ 
+# __Projektin rakenne__
+
+<img width="1204" height="342" alt="image" src="https://github.com/user-attachments/assets/251bae6b-1c96-48b2-b798-7ba397d2fcbf" /> 
+
 # __Koodi__
 
-hosts.ini: Määrittää kohdekoneeksi localhost, kertoo Ansiblelle, että kohdekoneen tehtävät ajetaan juuri /usr/bin/python3-tulkin avulla.
+hosts.ini: Määrittää kohdekoneeksi localhost sekä paikallisen yhteyden ja Python-tulkin.
 ```
 localhost ansible_connection=local
 
 [all:vars]
 ansible_python_interpreter=/usr/bin/python3
 ```
-ansible.cfg
+ansible.cfg: Määrittää Ansiblen oletusasetukset, kuten oletuskohdelistan.
 ```
 [defaults]
 inventory = hosts.ini
 ```
-site.yml
+site.yml: Määrittää playbookin pääajon, jossa tehtävät suoritetaan pääkäyttäjäoikeuksilla ja ajetaan ufw-rooli.
 ```
 - hosts: all
   become: true
   roles:
     - ufw
 ```
-main.yml
+main.yml: Asentaa tarvittavat paketit htop, curl, tree sekä ufw ja ottaa UFW-palomuurin käyttöön avaamalla TCP-portin 22.
 ```
 - apt:
     name:
@@ -54,24 +64,9 @@ main.yml
 - ufw:
     state: enabled
 ```
-# __Projektin rakenne__
-
-<img width="1204" height="342" alt="image" src="https://github.com/user-attachments/assets/251bae6b-1c96-48b2-b798-7ba397d2fcbf" /> 
-
-# __Käyttöönotto__ 
-
-- Lataa ZIP-tiedosto koneellesi
-- Mene terminaaliin ja kansioon "ansible" ja aja komento ``ansible-playbook site.yml -K``.
--  Kirjoita salasanasi kysyttäessä. 
 
 # __Lopputulos__
 
 <img width="2376" height="822" alt="image" src="https://github.com/user-attachments/assets/7d042e5a-07b3-4ada-93d0-7545d1a01df3" />
 
 <img width="2905" height="813" alt="image" src="https://github.com/user-attachments/assets/710f660f-9731-4bf5-805e-b4ecd897c313" />
-
-
-
-
-
-
