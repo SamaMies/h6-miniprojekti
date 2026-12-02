@@ -61,7 +61,7 @@ main.yml
 # __Käyttöönotto__ 
 
 - Lataa ZIP-tiedosto koneellesi
-- Mene terminaliin ja kansioon "ansible" ja aja komento ``ansible-playbook site.yml -K``.
+- Mene terminaaliin ja kansioon "ansible" ja aja komento ``ansible-playbook site.yml -K``.
 -  Kirjoita salasanasi kysyttäessä. 
 
 # __Lopputulos__
