@@ -24,6 +24,9 @@ Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
 # __Lopputulos__
 
+<img width="2376" height="822" alt="image" src="https://github.com/user-attachments/assets/7d042e5a-07b3-4ada-93d0-7545d1a01df3" />
+
+
 
 
 
