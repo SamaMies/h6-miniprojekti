@@ -45,7 +45,7 @@ site.yml: Määrittää playbookin pääajon, jossa tehtävät suoritetaan pää
   roles:
     - ufw
 ```
-main.yml: Asentaa tarvittavat paketit htop, curl, tree sekä ufw ja ottaa UFW-palomuurin käyttöön avaamalla TCP-portin 22.
+main.yml: Asentaa tarvittavat paketit (htop, curl, tree, ufw) ja ottaa UFW-palomuurin käyttöön avaamalla TCP-portin 22.
 ```
 - apt:
     name:
