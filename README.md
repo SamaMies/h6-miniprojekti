@@ -1,6 +1,6 @@
 # h6-miniprojekti
 
-
+# __Kuvaus__
 
 Tämän projektin ideana on automatisoida uuden Linux-palvelimen perusvalmistelu ja tietoturvan minimitaso yhdellä komennolla Ansiblen avulla.
 
