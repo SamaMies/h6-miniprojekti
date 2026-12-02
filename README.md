@@ -14,13 +14,15 @@ Se asentaa UFW-palomuurin, avaa sinne SSH-portin 22 ja laittaa palomuurin pääl
 
 Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
-# __Käyttöönotto__ 
-
 # __Koodi__
 
 # __Projektin rakenne__
 
 <img width="1204" height="342" alt="image" src="https://github.com/user-attachments/assets/251bae6b-1c96-48b2-b798-7ba397d2fcbf" /> 
+
+# __Käyttöönotto__ 
+
+Lataa ZIP-tiedosto koneellesi, mene terminaliin ja kansioon "ansible" ja aja komento ``ansible-playbook site.yml -K``. Kirjoita salasanasi kysyttäessä. 
 
 # __Lopputulos__
 
