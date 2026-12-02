@@ -18,7 +18,7 @@ Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
 # __Projektin rakenne__
 
-<img width="1204" height="342" alt="image" src="https://github.com/user-attachments/assets/251bae6b-1c96-48b2-b798-7ba397d2fcbf" />
+<img width="1204" height="342" alt="image" src="https://github.com/user-attachments/assets/251bae6b-1c96-48b2-b798-7ba397d2fcbf" /> 
 
 
 
