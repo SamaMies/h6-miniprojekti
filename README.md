@@ -16,7 +16,7 @@ Tämän projektin ideana on automatisoida uuden Linux-palvelimen perusvalmistelu
 
 # __Käyttöönotto__ 
 
-- Lataa ZIP-tiedosto koneellesi
+- Lataa ZIP-tiedosto ja pura se koneellasi
 - Mene terminaliin ja kansioon "ansible" ja aja komento ``ansible-playbook site.yml -K``.
 -  Kirjoita salasanasi pyydettäessä. 
  
