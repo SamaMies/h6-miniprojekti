@@ -1,4 +1,4 @@
-# h6-miniprojekti - Perusylläpidon työkalut ja palomuuri (UFW)
+# h6-miniprojekti - Perusylläpidon työkalut ja palomuuri (UFW) 
 
 - __Tekijät:__ Ahti Aunola ja Miro Hirvikoski
 - __Lisenssi:__ GNU General Public License v3.0
