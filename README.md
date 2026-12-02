@@ -16,7 +16,7 @@ Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
 # __Koodi__
 
-hosts.ini
+hosts.ini: Määrittää kohdekoneeksi localhost, kertoo Ansiblelle, että kohdekoneen tehtävät ajetaan juuri /usr/bin/python3-tulkin avulla.
 ```
 localhost ansible_connection=local
 
