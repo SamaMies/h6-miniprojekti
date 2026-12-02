@@ -28,7 +28,32 @@ ansible.cfg
 [defaults]
 inventory = hosts.ini
 ```
+site.yml
+```
+- hosts: all
+  become: true
+  roles:
+    - ufw
+```
+main.yml
+```
+- apt:
+    name:
+      - htop
+      - curl
+      - tree
+      - ufw
+    state: present
+    update_cache: true
 
+- ufw:
+    rule: allow
+    port: "22"
+    proto: tcp
+
+- ufw:
+    state: enabled
+```
 # __Projektin rakenne__
 
 <img width="1204" height="342" alt="image" src="https://github.com/user-attachments/assets/251bae6b-1c96-48b2-b798-7ba397d2fcbf" /> 
