@@ -1,4 +1,4 @@
-# h6-miniprojekti
+# h6-miniprojekti - Perusylläpidon työkalut ja palomuuri (UFW)
 
 # __Kuvaus__
 
