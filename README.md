@@ -16,4 +16,6 @@ Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
 # __Käyttöönotto__ 
 
+# __Rakenne__
+
 
