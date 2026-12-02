@@ -67,6 +67,10 @@ main.yml: Asentaa tarvittavat paketit (htop, curl, tree, ufw) ja ottaa UFW-palom
 
 # __Lopputulos__
 
+Komennon ``ansible-playbook site.yml -K`` ajo (salasana tarvittaessa):
+
 <img width="2376" height="822" alt="image" src="https://github.com/user-attachments/assets/7d042e5a-07b3-4ada-93d0-7545d1a01df3" />
+
+Udelleen ajo ja varmistus, että tila on idempotentti:
 
 <img width="2905" height="813" alt="image" src="https://github.com/user-attachments/assets/710f660f-9731-4bf5-805e-b4ecd897c313" />
