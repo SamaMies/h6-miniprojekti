@@ -16,7 +16,7 @@ Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
 # __Koodi__
 
-```
+```bash
 localhost ansible_connection=local
 
 [all:vars]
