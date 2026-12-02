@@ -18,7 +18,7 @@ Se asentaa myös ylläpidossa tarvittavat apuohjelmat kuten htop, curl ja treen.
 
 - Lataa ZIP-tiedosto koneellesi
 - Mene terminaliin ja kansioon "ansible" ja aja komento ``ansible-playbook site.yml -K``.
--  Kirjoita salasanasi kysyttäessä. 
+-  Kirjoita salasanasi pyydettäessä. 
  
 # __Projektin rakenne__
 
