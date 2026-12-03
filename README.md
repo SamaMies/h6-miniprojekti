@@ -17,7 +17,7 @@ Tämän projektin ideana on automatisoida uuden Linux-palvelimen perusvalmistelu
 
 - Lataa ZIP-tiedosto ja pura se koneellesi
 - Mene terminaaliin ja kansioon h6-miniprojekti-main/ansible
-- Päivitä paketit komennolla ``sudo apt update`
+- Päivitä paketit komennolla ``sudo apt update`` 
 - Aja komento ``ansible-playbook site.yml -K`` ja kirjoita salasanasi pyydettäessä
  
 # __Projektin rakenne__
