@@ -19,8 +19,7 @@ Vaatii ansiblen ennen käyttöönottoa
 
 - Lataa ZIP-tiedosto ja pura se koneellesi
 - Mene terminaaliin ja kansioon h6-miniprojekti-main/ansible
-- Päivitä paketit komennolla ``sudo apt update`` 
-- Aja komento ``ansible-playbook site.yml -K`` ja kirjoita salasanasi pyydettäessä
+- Päivitä paketit komennolla ``sudo apt update`` ja aja komento ``ansible-playbook site.yml -K``. Kirjoita salasanasi pyydettäessä
  
 # __Projektin rakenne__
 
