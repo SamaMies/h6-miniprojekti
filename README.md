@@ -18,7 +18,7 @@ Tämän projektin ideana on automatisoida uuden Linux-palvelimen perusvalmistelu
 Vaatii ansiblen ennen käyttöönottoa
 
 - Kopioi git ja aja ``git clone https://github.com/SamaMies/h6-miniprojekti.git`` tai lataa ZIP-tiedosto ja pura se koneellesi
-- Mene terminaaliin ja kansioon h6-miniprojekti-main/ansible
+- Mene terminaaliin ja kansioon h6-miniprojekti/ansible
 - Päivitä paketit komennolla ``sudo apt update`` ja aja komento ``ansible-playbook site.yml -K``. Kirjoita salasanasi pyydettäessä
  
 # __Projektin rakenne__
