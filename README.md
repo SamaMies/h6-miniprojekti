@@ -15,7 +15,7 @@ Tämän projektin ideana on automatisoida uuden Linux-palvelimen perusvalmistelu
 
 # __Käyttöönotto__ 
 
-Vaatii ansiblen asennuksen 
+Vaatii ansiblen ennen käyttöönottoa
 
 - Lataa ZIP-tiedosto ja pura se koneellesi
 - Mene terminaaliin ja kansioon h6-miniprojekti-main/ansible
